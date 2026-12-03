@@ -4,9 +4,9 @@ import net.ltgt.gradle.errorprone.errorprone
 
 plugins {
     java
-    id("org.springframework.boot") version "4.1.2"
+    id("org.springframework.boot") version "4.1.3"
     id("io.spring.dependency-management") version "1.1.7"
-    id("com.diffplug.spotless") version "8.11.0"
+    id("com.diffplug.spotless") version "8.12.0"
     id("name.remal.sonarlint") version "7.2.0"
     id("net.ltgt.errorprone") version "5.2.0"
     id("io.github.ben-manes.versions") version "0.67.0"
@@ -48,7 +48,7 @@ spotless {
 
     kotlinGradle { ktfmt().kotlinlangStyle() }
 
-    val prettierVersion = "3.9.10"
+    val prettierVersion = "3.10.1"
 
     yaml {
         target("**/*.yaml")
@@ -78,8 +78,8 @@ val mapstructVersion = "1.7.0.Beta2"
 val slugifyVersion = "4.0.1"
 val minioSdkVersion = "9.0.4"
 val restassuredVersion = "6.3.0"
-val errorProneCoreVersion = "2.52.0"
-val nullawayVersion = "0.14.3"
+val errorProneCoreVersion = "2.53.0"
+val nullawayVersion = "0.14.4"
 
 dependencies {
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
